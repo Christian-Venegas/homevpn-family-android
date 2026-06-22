@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardUsuarioAdmin"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:background="#FFFFFF"
+    android:elevation="4dp"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/tvUsuarioTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Usuario"
+        android:textColor="#111827"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvUsuarioEstado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estado: -"
+        android:textColor="#2563EB"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:paddingBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvUsuarioDetalle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Detalle del usuario"
+        android:textColor="#374151"
+        android:textSize="14sp"
+        android:lineSpacingExtra="3dp"
+        android:paddingBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnActivarUsuarioItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Activar"
+        android:layout_marginBottom="6dp" />
+
+    <Button
+        android:id="@+id/btnSuspenderUsuarioItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Suspender"
+        android:layout_marginBottom="6dp" />
+
+    <Button
+        android:id="@+id/btnBloquearUsuarioItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bloquear"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvRenovacionTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Renovación"
+        android:textColor="#111827"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:paddingBottom="6dp" />
+
+    <Button
+        android:id="@+id/btnRenovar1MesItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Renovar 1 mes"
+        android:layout_marginBottom="6dp" />
+
+    <Button
+        android:id="@+id/btnRenovar3MesesItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Renovar 3 meses"
+        android:layout_marginBottom="6dp" />
+
+    <Button
+        android:id="@+id/btnRenovar1AnioItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Renovar 1 año"
+        android:layout_marginBottom="6dp" />
+
+    <Button
+        android:id="@+id/btnSinExpiracionItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sin expiración" />
+
+    <Button
+        android:id="@+id/btnRestablecerContrasenaItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Restablecer contraseña"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

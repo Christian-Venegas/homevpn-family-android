@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollAdminPrincipal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F4F6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/contenedorAdminPrincipal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="28dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <LinearLayout
+            android:id="@+id/cardHeaderAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <TextView
+                android:id="@+id/tvTituloAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Panel administrador"
+                android:textAlignment="center"
+                android:textColor="#111827"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvSubtituloAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gestiona usuarios, dispositivos autorizados y sesiones RED de HomeRED Privada."
+                android:textAlignment="center"
+                android:textColor="#6B7280"
+                android:textSize="15sp"
+                android:lineSpacingExtra="3dp"
+                android:paddingBottom="14dp" />
+
+            <TextView
+                android:id="@+id/tvMensajeAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sesión activa como administrador."
+                android:textAlignment="center"
+                android:textColor="#2563EB"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardDispositivosAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvSeccionDispositivos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dispositivos"
+                android:textColor="#111827"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:paddingBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvDescripcionDispositivos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Revisa solicitudes, aprueba celulares y administra accesos autorizados."
+                android:textColor="#6B7280"
+                android:textSize="14sp"
+                android:lineSpacingExtra="2dp"
+                android:paddingBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnDispositivosPendientes"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="#2563EB"
+                android:text="Dispositivos pendientes"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnTodosDispositivos"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#374151"
+                android:text="Todos los dispositivos"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardUsuariosAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvSeccionUsuarios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Usuarios autorizados"
+                android:textColor="#111827"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:paddingBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvDescripcionUsuarios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Crea cuentas de acceso, renueva acceso y controla el estado de cada usuario."
+                android:textColor="#6B7280"
+                android:textSize="14sp"
+                android:lineSpacingExtra="2dp"
+                android:paddingBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnUsuarios"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="#2563EB"
+                android:text="Ver usuarios"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnCrearUsuario"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#374151"
+                android:text="Crear usuario"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardVpnAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvSeccionVpn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RED"
+                android:textColor="#111827"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:paddingBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvDescripcionVpn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Consulta conexiones activas, historial de sesiones y actividad RED."
+                android:textColor="#6B7280"
+                android:textSize="14sp"
+                android:lineSpacingExtra="2dp"
+                android:paddingBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnSesionesVpn"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#2563EB"
+                android:text="Sesiones RED"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardSeguridadAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvSeccionSeguridad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Seguridad"
+                android:textColor="#111827"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:paddingBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvDescripcionSeguridad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cierra la sesión al terminar para proteger el panel administrativo."
+                android:textColor="#6B7280"
+                android:textSize="14sp"
+                android:lineSpacingExtra="2dp"
+                android:paddingBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnCerrarSesionAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#6B7280"
+                android:text="Cerrar sesión"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

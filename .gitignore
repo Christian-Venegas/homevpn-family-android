@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local config
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# APK / AAB
+*.apk
+*.aab
+
+# Keystores
+*.jks
+*.keystore
+
+# Backup / database
+*.backup
+*.sql
+
+# Secrets
+.env

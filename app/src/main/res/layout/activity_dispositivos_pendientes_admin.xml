@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootDispositivosPendientes"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:id="@+id/scrollDispositivosPendientes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/contenedorDispositivosPendientes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/tvTituloDispositivosPendientes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dispositivos pendientes"
+                android:textAlignment="center"
+                android:textColor="#111827"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvSubtituloDispositivosPendientes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aprueba o rechaza solicitudes de acceso a RED."
+                android:textAlignment="center"
+                android:textColor="#6B7280"
+                android:textSize="15sp"
+                android:paddingBottom="16dp" />
+
+            <TextView
+                android:id="@+id/tvMensajeDispositivosPendientes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Consultando dispositivos pendientes..."
+                android:textAlignment="center"
+                android:textColor="#2563EB"
+                android:textSize="15sp"
+                android:paddingBottom="16dp" />
+
+            <TextView
+                android:id="@+id/tvCantidadDispositivosPendientes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pendientes encontrados: 0"
+                android:textColor="#374151"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingBottom="16dp" />
+
+            <ProgressBar
+                android:id="@+id/progressDispositivosPendientes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone"
+                android:layout_marginBottom="16dp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvDispositivosPendientesAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:paddingBottom="16dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/barraInferiorDispositivosPendientes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:elevation="8dp"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnActualizarDispositivosPendientes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Actualizar"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnVolverDispositivosPendientes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Volver"
+            android:layout_marginStart="8dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
